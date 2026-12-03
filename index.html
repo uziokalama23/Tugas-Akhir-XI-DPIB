@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tugas Akhir XI DPIB</title>
+<style>
+:root{--bg:#f6f4f0;--fg:#1c1c1e;--mut:#6b6b70;--card:#fff;--line:#e3dfd8;--acc:#a8814b;--ok:#2f7d54;--no:#b4533a}
+@media (prefers-color-scheme:dark){:root{--bg:#141415;--fg:#efede8;--mut:#a09d97;--card:#1d1d1f;--line:#2e2e31;--acc:#c9a26a;--ok:#5fbf8a;--no:#e08467;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;background:#cfd6dc}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .t{position:relative;padding:48px clamp(20px,6vw,80px);color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero small{letter-spacing:.35em;font-size:12px;opacity:.9}
+.hero h1{margin:8px 0 6px;font-weight:300;font-size:clamp(34px,7vw,80px);letter-spacing:.04em;line-height:1.05}
+.hero h1 b{font-weight:600}.hero p{margin:0;opacity:.9}
+.wrap{display:grid;grid-template-columns:210px 1fr;gap:32px;max-width:1100px;margin:0 auto;padding:40px 20px}
+nav{position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;gap:4px}
+nav a{color:var(--mut);text-decoration:none;padding:10px 14px;border-left:2px solid var(--line);transition:.2s}
+nav a:hover{color:var(--fg);border-color:var(--acc);background:var(--card)}
+section{margin-bottom:56px}h2{font-weight:400;font-size:26px;margin:0 0 4px}h2+p{color:var(--mut);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.sc{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+td.n,th.n{text-align:right}tfoot td{font-weight:600;border:0}
+.b{display:inline-block;padding:2px 12px;border-radius:99px;font-size:12px;font-weight:600}
+.l{color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.x{color:var(--no);background:color-mix(in srgb,var(--no) 14%,transparent)}
+input,select,button{font:inherit;color:var(--fg)}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);margin:6px 0 14px}
+button{background:var(--fg);color:var(--bg);border:0;border-radius:10px;padding:11px 20px;cursor:pointer}button:disabled{opacity:.5}
+.pay{display:grid;grid-template-columns:240px 1fr;gap:24px}.pay img{width:100%;border-radius:10px;border:1px solid var(--line)}
+.q{aspect-ratio:1;display:grid;place-items:center;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:10px;padding:12px}
+.msg{color:var(--mut);font-size:13px}.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0 0}.bar i{display:block;height:100%;background:var(--acc);width:0}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;padding-top:16px}nav{z-index:5;flex-direction:row;overflow-x:auto;background:var(--bg);padding:8px 0;top:0}nav a{border:0;border-bottom:2px solid var(--line);white-space:nowrap}.pay{grid-template-columns:1fr}}
+</style></head><body>
+<header class="hero" id="beranda">
+<svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa3b5"/><stop offset="1" stop-color="#e9e2d6"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3a46"/><stop offset="1" stop-color="#5b7083"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#s)"/><rect y="560" width="1200" height="140" fill="#b9b3a8"/>
+<rect x="520" y="300" width="560" height="260" fill="#f4f2ee"/><rect x="560" y="340" width="300" height="220" fill="url(#g)"/><rect x="880" y="340" width="160" height="150" fill="url(#g)"/>
+<rect x="400" y="270" width="500" height="34" fill="#fff"/><rect x="760" y="180" width="320" height="120" fill="#e7e2d9"/><rect x="790" y="212" width="260" height="56" fill="url(#g)"/>
+<rect x="300" y="420" width="260" height="140" fill="#d8d2c6"/><rect x="320" y="440" width="120" height="120" fill="url(#g)"/>
+<rect x="620" y="340" width="6" height="220" fill="#f4f2ee" opacity=".7"/><rect x="720" y="340" width="6" height="220" fill="#f4f2ee" opacity=".7"/><rect x="0" y="556" width="1200" height="6" fill="#8a847a" opacity=".5"/></svg>
+<div class="t"><small>KEGIATAN KELAS</small><h1><b>TUGAS AKHIR</b><br>XI DPIB</h1><p>Rancangan Maket &amp; Transparansi Iuran</p></div></header>
+<div class="wrap"><nav><a href="#rab">RAB Maket</a><a href="#iuran">Status Iuran</a><a href="#bayar">Bayar Iuran</a><a href="#beranda">↑ Beranda</a></nav>
+<main>
+<section id="rab"><h2>RAB Maket</h2><p>Rencana Anggaran Biaya.</p><div class="card"><div class="sc"><table><thead><tr><th>Material</th><th class="n">Harga</th><th class="n">Qty</th><th class="n">Jumlah</th></tr></thead><tbody id="rabB"><tr><td colspan="4" class="msg">Memuat…</td></tr></tbody><tfoot id="rabF"></tfoot></table></div></div></section>
+<section id="iuran"><h2>Status Iuran</h2><p id="iuranS">Memuat…</p><div class="card"><div class="sc"><table><thead><tr><th>#</th><th>Nama</th><th class="n">Iuran</th><th>Status</th><th>Tanggal</th></tr></thead><tbody id="iuB"></tbody></table></div><div class="bar"><i id="pb"></i></div></div></section>
+<section id="bayar"><h2>Bayar Iuran</h2><p>Pilih nama, bayar lewat QRIS, unggah bukti. Status otomatis menjadi lunas.</p><div class="card pay"><div><div class="q" id="qr"><img src="qris.png" alt="QRIS" onerror="this.parentNode.textContent='QRIS belum tersedia'"></div></div>
+<div><p style="margin:0">Nominal iuran: <b id="nom">-</b></p><label>Nama lengkap<select id="nm"></select></label><label>Bukti transfer (gambar)<input type="file" id="bf" accept="image/*"></label><button id="pbtn">Kirim bukti &amp; tandai lunas</button><p class="msg" id="pm"></p></div></div></section>
+</main></div>
+<script>
+// ===== GANTI dengan URL Web App Apps Script Anda =====
+const API="https://script.google.com/macros/s/AKfycbw71RU_xDebPllD0diBRs3qZI2btQ3G1XmGVz1RhwiPPlh8xRzS7jFTmHJFnOkaJkPp/exec";
+// =====================================================
+const $=s=>document.querySelector(s),rp=n=>"Rp"+Math.round(n).toLocaleString("id-ID");
+const td=(t,c)=>{const e=document.createElement("td");if(c)e.className=c;e.textContent=t;return e};
+let D={rab:[],iuran:[]};
+function render(){
+ const B=$("#rabB");B.textContent="";let tot=0;
+ D.rab.forEach(r=>{const ok=r.q>0&&r.h>0,j=ok?r.q*r.h:0;tot+=j;const tr=document.createElement("tr"),m=td(r.m);
+  const note=[r.c,r.s&&r.s!=="Terisi"?"("+r.s+")":""].filter(Boolean).join(" ");
+  if(note){const d=document.createElement("div");d.className="msg";d.style.whiteSpace="normal";d.textContent=note;m.append(d)}
+  tr.append(m,td(r.h?rp(r.h):"-","n"),td(r.q?r.q:"?","n"),td(ok?rp(j):"-","n"));B.append(tr)});
+ const F=$("#rabF");F.textContent="";if(D.rab.length){const tr=document.createElement("tr");tr.append(td("TOTAL (item yang sudah terisi)"),td(""),td(""),td(rp(tot),"n"));F.append(tr)}
+ const I=$("#iuB"),sel=$("#nm"),keep=sel.value;I.textContent="";sel.textContent="";let n=0;
+ D.iuran.forEach((m,i)=>{const ok=m.s==="LUNAS";if(ok)n++;const tr=document.createElement("tr"),s=td("");
+  const b=document.createElement("span");b.className="b "+(ok?"l":"x");b.textContent=ok?"Lunas":"Belum bayar";s.append(b);
+  tr.append(td(i+1),td(m.n),td(rp(m.i),"n"),s,td(ok&&m.t?new Date(m.t).toLocaleDateString("id-ID"):"-"));I.append(tr);
+  const o=document.createElement("option");o.value=i;o.textContent=m.n;sel.append(o)});
+ if(keep)sel.value=keep;
+ $("#iuranS").textContent=D.iuran.length?n+" dari "+D.iuran.length+" anggota sudah lunas":"Daftar anggota belum tersedia.";
+ $("#pb").style.width=(D.iuran.length?n/D.iuran.length*100:0)+"%";
+ const c=D.iuran[sel.value||0];$("#nom").textContent=c?rp(c.i):"-";
+}
+async function load(){try{const r=await fetch(API);D=await r.json();render()}catch(e){$("#iuranS").textContent="Gagal memuat data. Coba muat ulang halaman."}}
+$("#nm").onchange=render;
+function shrink(f){return new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{const k=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",.8).split(",")[1])};im.onerror=()=>no(new Error("Gambar tidak dapat dibaca. Gunakan JPG atau PNG."));im.src=u})}
+$("#pbtn").onclick=async()=>{const m=$("#pm"),f=$("#bf").files[0],c=D.iuran[$("#nm").value];
+ if(!c)return m.textContent="Daftar anggota belum tersedia.";if(!f)return m.textContent="Unggah bukti transfer dulu.";
+ const btn=$("#pbtn");btn.disabled=true;m.textContent="Mengunggah, mohon tunggu…";
+ try{const data=await shrink(f);const r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({nama:c.n,mime:"image/jpeg",data})});const j=await r.json();
+  if(!j.ok)throw new Error(j.error);m.textContent="Terima kasih! Status Anda: Lunas.";$("#bf").value="";await load()}
+ catch(e){m.textContent="Gagal: "+e.message}btn.disabled=false};
+load();
+</script></body></html>
